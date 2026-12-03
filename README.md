@@ -18,7 +18,9 @@
 
 입력(센서) → 판단(코드) → 출력(동작) → 표시(화면/웹)
 
-> 블록도 이미지를 여기에 넣으세요. 손그림 사진도 괜찮습니다.
+> <img width="562" height="856" alt="image" src="https://github.com/user-attachments/assets/0dc23587-a01c-41fb-9c29-d71c8389ac91" />
+
+
 
 ## 실행 방법
 
