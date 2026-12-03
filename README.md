@@ -18,7 +18,8 @@
 
 입력(센서) → 판단(코드) → 출력(동작) → 표시(화면/웹)
 
-> <img width="562" height="856" alt="image" src="https://github.com/user-attachments/assets/0dc23587-a01c-41fb-9c29-d71c8389ac91" />
+> <img width="595" height="587" alt="image" src="https://github.com/user-attachments/assets/3e84a96e-619a-4d08-ad4c-245d43eb35dd" />
+
 
 
 
