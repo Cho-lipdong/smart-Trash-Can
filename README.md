@@ -33,7 +33,7 @@
 
 ## 시연
 
-> https://github.com/Cho-lipdong/smart-Trash-Can/blob/86979f6d5530ad40070231725440cb69ab558e45/%EC%8A%A4%EB%A7%88%ED%8A%B8%20%EC%93%B0%EB%A0%88%EA%B8%B0%ED%86%B5%20%EC%8B%9C%EC%97%B0%20%EC%82%AC%EC%A7%84%20%EC%9E%90%EB%A3%8C.pptx
+> 스마트 쓰레기통 시연 사진 자료.pptx
 
 ## 내 역할
 
